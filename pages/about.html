@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Phone Store</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-row">
+        <a class="brand" href="index.html">ADAB PhoneStore</a>
+        <button
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="cart-link" href="cart.html"
+            >Cart (<span id="cart-count">0</span>)</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="container content">
+      <h2>About PhoneStore</h2>
+      <p>
+        welcome to ADAB Phonestore .We are here to satisfy your wants .We deals
+        with different products of mobile phones like samsung products, iphone
+        (Apple products), Oppo products, Realme products,vivo products. kindly
+        check the product page and choose mobile phone of your choice . kindly
+        rich out to us on the contact page for any help information
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> PhoneStore</p>
+      </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
