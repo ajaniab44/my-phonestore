@@ -63,13 +63,13 @@ function renderProductsGrid(products){
       <div class="meta small">${p.brand} • ${p.stock} in stock</div>
       <div class="actions">
         <div class="price">${formatPrice(p.price)}</div>
-        <button class="btn add-btn">Add</button>
+        <button class="btn add-btn" style="color: white;">Add to cart</button>
       </div>
     `;
     const btn = card.querySelector('.add-btn');
     btn.addEventListener('click', ()=>{
       addToCart({id:p.id, title:p.title, price:p.price, thumbnail:p.thumbnail});
-      btn.textContent = 'Added'; setTimeout(()=>btn.textContent='Add',900);
+      btn.textContent = 'Added'; setTimeout(()=>btn.textContent='Add to cart',900);
     });
     container.appendChild(card);
   });
@@ -89,7 +89,7 @@ function renderCartPage(){
             `<td>${formatPrice(item.price)}</td>`+
             `<td><input class="qty-input" type="number" min="0" value="${item.quantity||1}" data-id="${item.id}"></td>`+
             `<td>${formatPrice(total)}</td>`+
-            `<td><button class="btn remove-btn" data-id="${item.id}">Remove</button></td>`+
+            `<td><button class="btn remove-btn" data-id="${item.id}" style="color: white;">Remove</button></td>`+
             `</tr>`;
   });
 
